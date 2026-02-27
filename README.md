@@ -70,7 +70,7 @@ Since this is a personal learning journal, I'm documenting my own progress. Howe
 
 ## 📝 Author
 **Rahul Kashyap**  
-*Full Stack Developer Intern* | [GitHub Profile](https://github.com/rahulkashyap7)
+*Full Stack Developer / Software Developer* | [GitHub Profile](https://github.com/rahulkashyap7)
 
 ---
 *Created with 💙 to master the art of React.*
